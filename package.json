@@ -10,7 +10,7 @@
     "execa": "10.2.1",
     "globby": "17.0.0",
     "jest": "30.5.2",
-    "renovate": "45.35.3"
+    "renovate": "45.35.4"
   },
   "jest": {
     "testMatch": ["**/test.mjs"]
