@@ -15,8 +15,8 @@ devDependencies:
     specifier: 30.5.2
     version: 30.5.2
   renovate:
-    specifier: 45.35.3
-    version: 45.35.3(typanion@3.14.0)
+    specifier: 45.35.4
+    version: 45.35.4(typanion@3.14.0)
 
 packages:
 
@@ -1794,8 +1794,8 @@ packages:
     resolution: {integrity: sha512-EtMX6XjRWSastG2SdkmSQByPtJ9dx/NIjnHbpQPCYt62j4RmSx5rgLTGpw0YCjF5h191gZOmBfheOT23cRSFdw==}
     dev: true
 
-  /@simple-git/argv-parser@3.1.1:
-    resolution: {integrity: sha512-BWmFv6Bl71JTImR8//UzHT+9LMZhP106K+OXjZO34oa6OT4BIHI5tHFw+4peYGhEikcYFIYVVQ7pI/eqVooyUg==}
+  /@simple-git/argv-parser@3.1.2:
+    resolution: {integrity: sha512-rXx4oVdBE5nra0n9A50zMc0K0jVMY8Tc2H8cULUgEuRXoNoE87YalUNW7Z/38Db8iBK57IGnqyIwm6ZzXqICWg==}
     dependencies:
       '@simple-git/args-pathspec': 1.0.4
     dev: true
@@ -2023,7 +2023,7 @@ packages:
   /@types/mdast@4.0.4:
     resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==}
     dependencies:
-      '@types/unist': 2.0.11
+      '@types/unist': 3.0.3
     dev: true
 
   /@types/moo@0.5.10:
@@ -2063,10 +2063,6 @@ packages:
 
   /@types/treeify@1.0.3:
     resolution: {integrity: sha512-hx0o7zWEUU4R2Amn+pjCBQQt23Khy/Dk56gQU5xi5jtPL1h83ACJCeFaB2M/+WO1AntvWrSoVnnCAfI1AQH4Cg==}
-    dev: true
-
-  /@types/unist@2.0.11:
-    resolution: {integrity: sha512-CmBKiL6NNo/OqgmMn95Fk9Whlp2mtvIv+KNpQKN2F4SjvrEesubTRWGYSg+BnWZOnlCaSTU1sMpsBOzgbYhnsA==}
     dev: true
 
   /@types/unist@3.0.3:
@@ -5215,8 +5211,8 @@ packages:
     dev: true
     optional: true
 
-  /node-html-parser@9.0.15:
-    resolution: {integrity: sha512-iKeexJ+n6H0OcN4+1Q9NRcy6K3PJcOoGD2NeS+4pa40Xoz8iRkrbqd1k7zjnBAN4z8dP4jfk4FvxuuU2FkCScw==}
+  /node-html-parser@9.0.16:
+    resolution: {integrity: sha512-GgbzYGtM3yoHYUjuNVAEX4/I4pTqqNFnlOb7KvCo0XuNARQgNbaJQ2wg0u6nNIeli7WBEQYp+GoYDW8oEbDE4A==}
     dependencies:
       css-select: 5.2.2
       entities: 8.1.0
@@ -5692,8 +5688,8 @@ packages:
       - supports-color
     dev: true
 
-  /renovate@45.35.3(typanion@3.14.0):
-    resolution: {integrity: sha512-UaI56vGL9LCZo2tAigHpfpdvpvimYsQmDkKgpKNGGjke2ORrE10AkfjaOrneFG+I5Qt0RPPRjTD4pAowMH9Kzg==}
+  /renovate@45.35.4(typanion@3.14.0):
+    resolution: {integrity: sha512-YlYGLZbdsR1qiDq62tr24vCn59zW4gMJZZbUEEFGttYP9b+3WbosChvunRKt5XJwGCCbkCz65xDe1tAEeJD2QA==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
     dependencies:
@@ -5788,7 +5784,7 @@ packages:
       moo: 0.5.3
       ms: 2.1.3
       neotraverse: 1.0.2
-      node-html-parser: 9.0.15
+      node-html-parser: 9.0.16
       p-all: 5.0.1
       p-map: 7.1.2
       p-queue: 10.0.0
@@ -5806,7 +5802,7 @@ packages:
       semver-stable: 3.0.0
       semver-utils: 1.1.4
       shlex: 3.0.1
-      simple-git: 4.2.1
+      simple-git: 4.2.2
       slugify: 1.6.9
       source-map-support: 0.5.21
       strip-json-comments: 5.1.0
@@ -6031,13 +6027,13 @@ packages:
     engines: {node: '>=14'}
     dev: true
 
-  /simple-git@4.2.1:
-    resolution: {integrity: sha512-umB87Qpd1nZV81rj5ElISBmhknntFMFEskdCaBdNo8uwNWHNXb/AriYwxv58b57tDAzTjwLml6vZ62ElOu7Ddg==}
+  /simple-git@4.2.2:
+    resolution: {integrity: sha512-oivo6HdK51mV+mZD+ZiL9rWUkBMpHFg2sMdtlpYN5tFNBp8eQJVo0xQ2rZu5G7b89UuLBK1u7S0XkefMIPsG1A==}
     dependencies:
       '@kwsites/file-exists': 1.1.1
       '@kwsites/promise-deferred': 1.1.1
       '@simple-git/args-pathspec': 1.0.4
-      '@simple-git/argv-parser': 3.1.1
+      '@simple-git/argv-parser': 3.1.2
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
